@@ -7,12 +7,11 @@ Todo lo mencionado se acordó en la reunión realizada el 7 de octubre y entre t
 Segunda semana (16 de octubre): En esta semana realizaremos el análisis de requisitos, los casos de uso y el Proceso Unificado de Desarrollo. El Proceso Unificado de Desarrollo se subirá al Drive y el resto, al GitHub. 
 (Actualización día 29) Todo se realizó después de la reunión el mismo día y sólo se subió el documento del Proceso Unificado de Desarrollo, el análisis de requisitos y los casos de uso se subió hoy al GitHub.
 
- Tercera semana (29 de octubre): En esta semana, se realizará una evaluación del plan de proyecto y la especificación de requisitos, que se realizará entre todos. Además se comienza el modelo de análisis y de diseño. 
+ Tercera semana (29 de octubre): En esta semana, se realizará una evaluación del plan de proyecto y la especificación de requisitos, que se realizará entre todos. Además se comienzará el modelo de análisis y de diseño. 
 Como nos saltamos el paso de especificación de requisitos, lo realizaremos y actualizaremos el diagrama de casos de uso y el análisis de requisitos subiendo otra versión del Visual Paradigm.
 En este día Alberto añadirá una parte de la implementación que es la creación de las clases. 
 
-
-
+Cuarta semana (6 de noviembre): Se ha reestablecido el código de proyecto del GitHub adecuándonos a la herramienta Maven. Al habernos reunido con nuestro supervisor del proyecto, se ha evaluado la estructura de nuestro Proceso Unificado de Desarrollo, y por lo tanto, se ha transformado la jornada laboral fija de 8 horas por una jornada flexible que varía según las horas trabajadas.
 
 
 
