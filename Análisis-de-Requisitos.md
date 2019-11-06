@@ -1,0 +1,1 @@
+Se ha realizado un analisis textual del enunciado de la práctica para identificar los requisitos. Dicho analisis se encuentra en [este archivo](https://drive.google.com/file/d/1eOA8nHRVwujVa66NiJDbMRPPIgqTF_hI/view?usp=sharing) de Visual Paradigm.
