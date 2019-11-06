@@ -1,4 +1,8 @@
+# Taller de coches
 * [Plan de Proyecto](https://github.com/AlejandroRuizHuertas/hingra/wiki/Plan-de-Proyecto)
+* [Análisis de Requisitos](https://github.com/AlejandroRuizHuertas/hingra/wiki/An%C3%A1lisis-de-Requisitos)
+*[Especificación de Requisitos](https://github.com/AlejandroRuizHuertas/hingra/wiki/Especificaci%C3%B3n-de-Requisitos)
+*[Casos de Uso](https://github.com/AlejandroRuizHuertas/hingra/wiki/Casos-de-Uso)
 ##  Modelo de Refencia de procesos
 * [Proceso de Aseguramiento de la Calidad](https://github.com/AlejandroRuizHuertas/hingra/wiki/Proceso-de-Aseguramiento-de-la-Calidad)
 * [Proceso de Suministo](https://github.com/AlejandroRuizHuertas/hingra/wiki/Proceso-de-suministro)
