@@ -1,1 +1,0 @@
-[Plan de Proyecto](https://github.com/AlejandroRuizHuertas/hingra/wiki/Plan-de-Proyecto)
