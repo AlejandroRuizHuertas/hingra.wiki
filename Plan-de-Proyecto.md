@@ -1,4 +1,4 @@
-Plan de Proyecto
+
 
 Primera semana (7 de octubre): En la primera semana nos dedicaremos a repasar los objetivos del proyecto, revisaremos los presupuestos, y crearemos nuestra página web, nuestro Drive y el GitHub.
 La actualización de la página web incluye el apartado de “Cómo trabajamos” y el “Portal de transparencia”.
