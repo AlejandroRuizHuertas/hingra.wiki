@@ -1,1 +1,1 @@
-Welcome to the hingra wiki!
+Bienvenido a la Wiki sobre el proyecto Taller de Coches. Para poder seguir el desarrollo de dicho proyecto dispone del [plan de proyecto](https://github.com/AlejandroRuizHuertas/hingra/wiki/Plan-de-Proyecto)
