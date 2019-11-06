@@ -10,7 +10,7 @@ Segunda semana (16 de octubre): En esta semana realizaremos el análisis de requ
  Tercera semana (29 de octubre): En esta semana, se realizará una evaluación del plan de proyecto y la especificación de requisitos, que se realizará entre todos. Como nos saltamos el paso de especificación de requisitos, lo realizaremos y actualizaremos el diagrama de casos de uso y el análisis de requisitos subiendo otra versión del Visual Paradigm.
 En este día Alberto añadirá una parte de la implementación que es la creación de las clases. Además, se añadió el Proceso Unificado de Desarrollo al Drive.
 
-Cuarta semana (6 de noviembre): Se ha reestablecido el código de proyecto del GitHub adecuándonos a la herramienta Maven. Al habernos reunido con nuestro supervisor del proyecto, se ha evaluado la estructura de nuestro Proceso Unificado de Desarrollo, y por lo tanto, se ha transformado la jornada laboral fija de 8 horas por una jornada flexible que varía según las horas trabajadas. También se ha creado en el apartado Wiki, una página sobre Son ,partes y objetivos
+Cuarta semana (6 de noviembre): Se ha reestablecido el código de proyecto del GitHub adecuándonos a la herramienta Maven. Al habernos reunido con nuestro supervisor del proyecto, se ha evaluado la estructura de nuestro Proceso Unificado de Desarrollo, y por lo tanto, se ha transformado la jornada laboral fija de 8 horas por una jornada flexible que varía según las horas trabajadas. También se ha creado en el apartado Wiki, una página sobre el Modelo de Referencias de Son ,partes y objetivos
 
 
 
