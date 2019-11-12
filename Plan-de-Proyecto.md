@@ -11,7 +11,7 @@ En este día Alberto añadirá una parte de la implementación que es la creaci�
 **Cuarta semana (6 de noviembre)**: Se ha reestablecido el código de proyecto del GitHub adecuándonos a la herramienta Maven. Al habernos reunido con nuestro supervisor del proyecto, se ha evaluado la estructura de nuestro Proceso Unificado de Desarrollo, y por lo tanto, se ha transformado la jornada laboral fija de 8 horas por una jornada flexible que varía según las horas trabajadas. También se ha creado en el apartado Wiki, distintas paginas para cada proceso; accesibles desde la [barra lateral](https://github.com/AlejandroRuizHuertas/hingra/wiki/_Sidebar-Sidebar) de esta, mostrando cómo son, sus partes y sus objetivos. También hemos reflejado el [análisis de requisitos](https://github.com/AlejandroRuizHuertas/hingra/wiki/An%C3%A1lisis-de-Requisitos), la [especificación de requisitos](https://github.com/AlejandroRuizHuertas/hingra/wiki/Especificaci%C3%B3n-de-Requisitos) y los [casos de uso](https://github.com/AlejandroRuizHuertas/hingra/wiki/Casos-de-Uso) en la wiki.
 
 **Quinta semana (12 de noviembre)**: Según lo visto en el laboratorio de hoy día 12, se ha acordado en la organización del proyecto los siguientes cambios aplicables a partir de la iteración número 3:
-* Se añade diagrama de Caso de Uso **individual** para cada iteración.
+* Se añade un diagrama de Caso de Uso **individual** para cada iteración.
 * Al final de cada iteración se obtendrá un **release**, disponible en el repositorio GitHub. Empezamos en la 0.3alpha
 
 
