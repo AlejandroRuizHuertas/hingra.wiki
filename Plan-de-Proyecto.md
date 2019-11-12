@@ -1,20 +1,18 @@
-
-
-Primera semana (7 de octubre): En la primera semana nos dedicaremos a repasar los objetivos del proyecto, revisaremos los presupuestos, y crearemos nuestra página web, nuestro Drive y el GitHub.
+**Primera semana (7 de octubre)**: En la primera semana nos dedicaremos a repasar los objetivos del proyecto, revisaremos los presupuestos, y crearemos nuestra página web, nuestro Drive y el GitHub.
 La actualización de la página web incluye el apartado de “Cómo trabajamos” y el “Portal de transparencia”.
 Todo lo mencionado se acordó en la reunión realizada el 7 de octubre y entre todos, realizamos estos objetivos el mismo día.
 
-Segunda semana (16 de octubre): En esta semana realizaremos el análisis de requisitos, los casos de uso y el Proceso Unificado de Desarrollo. El Proceso Unificado de Desarrollo se subirá al Drive y el resto, al GitHub. 
+**Segunda semana (16 de octubre)**: En esta semana realizaremos el análisis de requisitos, los casos de uso y el Proceso Unificado de Desarrollo. El Proceso Unificado de Desarrollo se subirá al Drive y el resto, al GitHub. 
 (Actualización día 29) Todo se realizó después de la reunión el mismo día y sólo se subió el documento del Proceso Unificado de Desarrollo, el análisis de requisitos y los casos de uso se subió hoy al GitHub.
 
- Tercera semana (29 de octubre): En esta semana, se realizará una evaluación del plan de proyecto y la especificación de requisitos, que se realizará entre todos, y actualizaremos el diagrama de casos de uso y el análisis de requisitos subiendo otra versión del Visual Paradigm.
+**Tercera semana (29 de octubre)**: En esta semana, se realizará una evaluación del plan de proyecto y la especificación de requisitos, que se realizará entre todos, y actualizaremos el diagrama de casos de uso y el análisis de requisitos subiendo otra versión del Visual Paradigm.
 En este día Alberto añadirá una parte de la implementación que es la creación de las clases. 
 
-Cuarta semana (6 de noviembre): Se ha reestablecido el código de proyecto del GitHub adecuándonos a la herramienta Maven. Al habernos reunido con nuestro supervisor del proyecto, se ha evaluado la estructura de nuestro Proceso Unificado de Desarrollo, y por lo tanto, se ha transformado la jornada laboral fija de 8 horas por una jornada flexible que varía según las horas trabajadas. También se ha creado en el apartado Wiki, distintas paginas para cada proceso; accesibles desde la [barra lateral](https://github.com/AlejandroRuizHuertas/hingra/wiki/_Sidebar-Sidebar) de esta, mostrando cómo son, sus partes y sus objetivos. También hemos reflejado el [análisis de requisitos](https://github.com/AlejandroRuizHuertas/hingra/wiki/An%C3%A1lisis-de-Requisitos), la [especificación de requisitos](https://github.com/AlejandroRuizHuertas/hingra/wiki/Especificaci%C3%B3n-de-Requisitos) y los [casos de uso](https://github.com/AlejandroRuizHuertas/hingra/wiki/Casos-de-Uso) en la wiki.
+**Cuarta semana (6 de noviembre)**: Se ha reestablecido el código de proyecto del GitHub adecuándonos a la herramienta Maven. Al habernos reunido con nuestro supervisor del proyecto, se ha evaluado la estructura de nuestro Proceso Unificado de Desarrollo, y por lo tanto, se ha transformado la jornada laboral fija de 8 horas por una jornada flexible que varía según las horas trabajadas. También se ha creado en el apartado Wiki, distintas paginas para cada proceso; accesibles desde la [barra lateral](https://github.com/AlejandroRuizHuertas/hingra/wiki/_Sidebar-Sidebar) de esta, mostrando cómo son, sus partes y sus objetivos. También hemos reflejado el [análisis de requisitos](https://github.com/AlejandroRuizHuertas/hingra/wiki/An%C3%A1lisis-de-Requisitos), la [especificación de requisitos](https://github.com/AlejandroRuizHuertas/hingra/wiki/Especificaci%C3%B3n-de-Requisitos) y los [casos de uso](https://github.com/AlejandroRuizHuertas/hingra/wiki/Casos-de-Uso) en la wiki.
 
-Quinta semana (12 de noviembre): Según lo visto en el laboratorio de hoy día 12, se ha acordado en la organización del proyecto los siguientes cambios aplicables a partir de la iteración número 3:
+**Quinta semana (12 de noviembre)**: Según lo visto en el laboratorio de hoy día 12, se ha acordado en la organización del proyecto los siguientes cambios aplicables a partir de la iteración número 3:
 * Se añade diagrama de Caso de Uso **individual** para cada iteración.
-* Al final de cada iteración se obtendrá un **release**, disponible en el repositorio GitHub.
+* Al final de cada iteración se obtendrá un **release**, disponible en el repositorio GitHub. Empezamos en la 0.3alpha
 
 
 
