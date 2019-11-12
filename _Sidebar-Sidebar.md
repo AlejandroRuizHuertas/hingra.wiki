@@ -4,14 +4,4 @@
 * [Especificación de Requisitos](https://github.com/AlejandroRuizHuertas/hingra/wiki/Especificaci%C3%B3n-de-Requisitos)
 * [Casos de Uso](https://github.com/AlejandroRuizHuertas/hingra/wiki/Casos-de-Uso)
 * [Planificación del Proyecto](https://docs.google.com/document/d/1vsS_fWb8-80at167u1cJgV62zRY3GUzO1zIlUQrzpps/edit?usp=sharing)
-##  Modelo de Refencia de procesos
-* [Proceso de Aseguramiento de la Calidad](https://github.com/AlejandroRuizHuertas/hingra/wiki/Proceso-de-Aseguramiento-de-la-Calidad)
-* [Proceso de Suministo](https://github.com/AlejandroRuizHuertas/hingra/wiki/Proceso-de-suministro)
-* [Proceso de Definición de Necesidades y Requisitos de stakeholders](https://github.com/AlejandroRuizHuertas/hingra/wiki/Proceso-de-Definici%C3%B3n-de-Necesidades-y-Requisitos-de-stakeholders)
-* [Proceso de Evaluación y Control del Proyecto](https://github.com/AlejandroRuizHuertas/hingra/wiki/Proceso-de-Evaluaci%C3%B3n-y-Control-del-Proyecto)
-* [Proceso de Gestión de la Configuración](https://github.com/AlejandroRuizHuertas/hingra/wiki/Proceso-de-Gesti%C3%B3n-de-la-Configuraci%C3%B3n)
-* [Proceso de Gestión del Modelo de Ciclo de Vida](https://github.com/AlejandroRuizHuertas/hingra/wiki/Proceso-de-Gesti%C3%B3n-del-Modelo-de-Ciclo-de-Vida)
-* [Proceso de Implementación](https://github.com/AlejandroRuizHuertas/hingra/wiki/Proceso-de-Implementaci%C3%B3n)
-* [Proceso de Medición](https://github.com/AlejandroRuizHuertas/hingra/wiki/Proceso-de-Medici%C3%B3n)
-* [Proceso de Planificación del Proyecto](https://github.com/AlejandroRuizHuertas/hingra/wiki/Proceso-de-Planificaci%C3%B3n-del-Proyecto)
-* [Proceso de suministro](https://github.com/AlejandroRuizHuertas/hingra/wiki/Proceso-de-suministro)
+##  Iteraciones
