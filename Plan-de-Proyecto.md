@@ -13,6 +13,7 @@ En este día Alberto añadirá una parte de la implementación que es la creaci�
 **Quinta semana (12 de noviembre)**: Según lo visto en el laboratorio de hoy día 12, se ha acordado en la organización del proyecto los siguientes cambios aplicables a partir de la iteración número 3:
 * Se añade un diagrama de Caso de Uso **individual** para cada iteración.
 * Al final de cada iteración se obtendrá un **release**, disponible en el repositorio GitHub. Empezamos en la 0.3alpha
+Noelia actualizará el día 13 de Noviembre una serie de cambios en el Visual Paradigm, dentro de los diagramas, para añadir y corregir ciertos fallos.
 
 
 
