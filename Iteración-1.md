@@ -4,12 +4,15 @@ En esta iteración se desarrolla el CdU1: Reservar un box.
 1. Diagrama de Comunicación 
 ![](https://i.imgur.com/OMica64.png)
 Autor:Noelia
+
 2. Diagrama de clases de analisis
 ![](https://i.imgur.com/YxtV3oT.png)
 Autor:Pablo
+
 3. Diagrama de clases de diseño
 ![](https://i.imgur.com/OeSCp9l.png)
 Autor:Alberto
+
 4. Diagrama de Interacción
 ![](https://i.imgur.com/3ASjHZU.png)
 Autor:Alejandro
