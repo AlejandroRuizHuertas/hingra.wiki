@@ -5,3 +5,5 @@
 * [Casos de Uso](https://github.com/AlejandroRuizHuertas/hingra/wiki/Casos-de-Uso)
 * [Planificación del Proyecto](https://docs.google.com/document/d/1vsS_fWb8-80at167u1cJgV62zRY3GUzO1zIlUQrzpps/edit?usp=sharing)
 ##  Iteraciones
+* [Iteración 1](https://github.com/AlejandroRuizHuertas/hingra/wiki/Iteraci%C3%B3n-1)
+* [Iteración 2](https://github.com/AlejandroRuizHuertas/hingra/wiki/Iteraci%C3%B3n-2)
