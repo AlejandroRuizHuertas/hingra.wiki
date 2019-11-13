@@ -1,11 +1,21 @@
 En esta iteración se desarrolla el CdU1: Reservar un box.
-Fase de Analisis.
+
+# Diagramas
 1. Diagrama de Comunicación 
-Noelia
+![](https://i.imgur.com/OMica64.png)
+Autor:Noelia
 2. Diagrama de clases de analisis
-Pablo
+![](https://i.imgur.com/YxtV3oT.png)
+Autor:Pablo
 3. Diagrama de clases de diseño
-Alberto
+![](https://i.imgur.com/OeSCp9l.png)
+Autor:Alberto
 4. Diagrama de Interacción
-Alejandro
+![](https://i.imgur.com/3ASjHZU.png)
+Autor:Alejandro
+
+# Implementación
+Finalizada con el merge pull de la rama Iteración 1
+https://github.com/AlejandroRuizHuertas/hingra/commit/93f6a1a1829799089645f7680b6209483e3daee5
+Autor del commit: Alejandro
 
