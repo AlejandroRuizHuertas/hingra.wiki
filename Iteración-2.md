@@ -1,4 +1,4 @@
-En esta iteración se desarrolla el CdU1:Ver turnos box.
+En esta iteración se desarrolla el CdU2:Ver turnos box.
 
 # Diagramas
 1. Diagrama de Comunicación 
