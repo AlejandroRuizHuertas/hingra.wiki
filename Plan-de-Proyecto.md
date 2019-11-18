@@ -16,5 +16,6 @@ En este día Alberto añadirá una parte de la implementación que es la creaci�
 
 Noelia actualizará el día 13 de Noviembre una serie de cambios en el Visual Paradigm, dentro de los diagramas, para añadir y corregir ciertos fallos.
 
+Los diagramas en cada iteración, las hacemos individualmente aunque en ciertas ocasiones, utilizamos el mismo ordenador para realizarlas.
 
 
