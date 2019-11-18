@@ -18,4 +18,5 @@ Noelia actualizará el día 13 de Noviembre una serie de cambios en el Visual Pa
 
 Los diagramas en cada iteración, las hacemos individualmente aunque en ciertas ocasiones, utilizamos el mismo ordenador para realizarlas.
 
+El día 18 de Noviembre nos dimos cuenta que faltaba un Caso de Uso en el diagrama general de casos de usos, el caso de uso era "Marcar como ocupado" y ya fue añadido a dicho diagrama.
 
