@@ -14,10 +14,12 @@ En este día Alberto añadirá una parte de la implementación que es la creaci�
 * Se añade un diagrama de Caso de Uso **individual** para cada iteración.
 * Al final de cada iteración se obtendrá un **release**, disponible en el repositorio GitHub. Empezamos en la 0.3alpha
 
+Las paginas sobre los modelos de los procesos han sido movidos de la Wiki a la web de la empresa. Se ha creado para cada iteración una pagina en la wiki donde se expone lo creado en ellas.
+
 Noelia actualizará el día 13 de Noviembre una serie de cambios en el Visual Paradigm, dentro de los diagramas, para añadir y corregir ciertos fallos.
 
 Los diagramas en cada iteración, las hacemos individualmente aunque en ciertas ocasiones, utilizamos el mismo ordenador para realizarlas.
 
 El día 18 de Noviembre nos dimos cuenta que faltaba un Caso de Uso en el diagrama general de casos de usos, el caso de uso era "Marcar como ocupado" y ya fue añadido a dicho diagrama, además fueron creados los diagramas individuales de Caso de Uso tanto de la primera iteración como de la segunda, ya que temabién nos faltaban.
 
-**Sexta semana(19 de noviembre)**: Hemos hecho una nueva versión del Visual Paradigm, en el que hemos añadido ciertas características que nos faltaban en los diagramas de cada iteración. El Caso de Uso 13 estaba puesto como "Actualizar BD" en el excel del PUD por error, ya se ha corregido y puesto como "Asignar mecánico".
+**Sexta semana(19 de noviembre)**: Hemos hecho una nueva versión del Visual Paradigm, en el que hemos añadido ciertas características que nos faltaban en los diagramas de cada iteración. El Caso de Uso 13 estaba puesto como "Actualizar BD" en el excel del PUD por error, ya se ha corregido y puesto como "Asignar mecánico". El flujo de la planificación se esta realizando según lo previsto. Siendo a fecha de hoy 19 martes de noviembre, el proyecto se encuentra por el inicio de la iteración 6.
