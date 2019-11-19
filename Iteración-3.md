@@ -26,4 +26,6 @@ Autor del commit: Alejandro
 
 El merge fue autorizado por el responsable del proyecto: Alejandro
 
+Se crea la primera release [0.3-Alpha](https://github.com/AlejandroRuizHuertas/hingra/releases/tag/0.3-alpha)
+
 El resultado de toda la iteración lo podrá encontrar en [este fichero de VisualParadigm](https://drive.google.com/file/d/1XUaSYQBytb5kjXDo1phTBMT393NPJdHl/view?usp=sharing)
