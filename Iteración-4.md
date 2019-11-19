@@ -19,7 +19,7 @@ Autor:Alberto
 Autor:Alejandro
 
 # Implementación
-Finalizada con el merge pull de la rama Iteración 3
+Finalizada con el merge pull de la rama Iteración 4
 [Link commit](https://github.com/AlejandroRuizHuertas/hingra/commit/3071d1eb1f7d85cdfac855a66be46e57637bfc7f)
 
 Autor del commit: Alejandro
