@@ -18,7 +18,7 @@ Las paginas sobre los modelos de los procesos han sido movidos de la Wiki a la w
 
 Noelia actualizará el día 13 de Noviembre una serie de cambios en el Visual Paradigm, dentro de los diagramas, para añadir y corregir ciertos fallos.
 
-Los diagramas en cada iteración, las hacemos individualmente aunque en ciertas ocasiones, utilizamos el mismo ordenador para realizarlas.
+Los diagramas en cada iteración, las hacemos individualmente aunque en ciertas ocasiones, utilizamos el mismo ordenador para realizarlas, pudiendo haber dos diagramas creados en la misma versión.
 
 
 **Sexta semana(19 de noviembre)**: El día 18 de Noviembre nos dimos cuenta que faltaba un Caso de Uso en el diagrama general de casos de usos, el caso de uso era "Marcar como ocupado" y ya fue añadido a dicho diagrama, además fueron creados los diagramas individuales de Caso de Uso tanto de la primera iteración como de la segunda, ya que temabién nos faltaban.
