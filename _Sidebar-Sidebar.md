@@ -3,7 +3,7 @@
 * [Análisis de Requisitos](https://github.com/AlejandroRuizHuertas/hingra/wiki/An%C3%A1lisis-de-Requisitos)
 * [Especificación de Requisitos](https://github.com/AlejandroRuizHuertas/hingra/wiki/Especificaci%C3%B3n-de-Requisitos)
 * [Casos de Uso](https://github.com/AlejandroRuizHuertas/hingra/wiki/Casos-de-Uso)
-* [Planificación del Proyecto](https://drive.google.com/open?id=1vsS_fWb8-80at167u1cJgV62zRY3GUzO1zIlUQrzpps)
+* [Planificación del Proyecto](https://drive.google.com/open?id=1DEL17JPTx1yTv-MQadK4OuuDqjx1s7vi)
 * [Plan de Configuración](https://drive.google.com/open?id=1Oji_jjwXB8u9NdsLYF_64cEO4_jYDjQs)
 ##  Iteraciones
 * [Iteración 1](https://github.com/AlejandroRuizHuertas/hingra/wiki/Iteraci%C3%B3n-1)
