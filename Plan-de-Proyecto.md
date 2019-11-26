@@ -27,3 +27,7 @@ Hemos hecho una nueva versión del Visual Paradigm, en el que hemos añadido cie
 
 **Séptima semana (25 de noviembre)**: Debido a los cierres de las oficinas centrales de Hingra y haber terminado la iteración a última hora de la jornada, el 25 de noviembre se realizaron el merge y la creación de la release de la iteración 7. Debido a su bajo riesgo, esto se ha podido hacer de forma satisfactoria y que no suponga ninguna pérdida para la empresa.
 Debido a que la deadline es en esta semana, tras una reunión de la junta ejecutiva hemos decidido unánimemente que el proyecto se cerrará con la iteración número 9 para poder ser evaluada.
+
+Nos hemos dado cuenta en una reunión con Ismael de que nosotros tenemos un plan de versiones implícito, es decir, se refleja tanto en los commits como en el Plan de Proyecto, pero no tenemos un documento en el que se refleje un listado como tal de todas las versiones, por lo tanto esta semana se realizará.
+
+
